@@ -1,5 +1,7 @@
 Data general
 
+Simulador Arduino Online https://wokwi.com/
+
 FFT para analisis de frecuencias / funcionamiento de motores por vibracion y RPM
 
 Libreria FFT de Arduino, obtiene Frec dominante
